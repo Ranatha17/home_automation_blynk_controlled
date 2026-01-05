@@ -1,0 +1,7 @@
+# Arduino build files
+build/
+*.hex
+
+# Windows junk
+Thumbs.db
+desktop.ini
